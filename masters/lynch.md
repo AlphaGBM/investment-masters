@@ -1,46 +1,29 @@
-# Peter Lynch -- Fidelity Magellan Fund
+# Peter Lynch · 彼得·林奇
 
-## One-Line Summary
-Invest in what you know, do the homework, and find "ten-baggers" early -- growth at a reasonable price, one well-understood company at a time.
+## Lens: A business story that survives the numbers
 
-## Core Methodology
+Turn product familiarity into a research question, then test it. This is an AlphaGBM educational worksheet inspired by a public investing tradition, not the investor’s current opinion, endorsement or proprietary system. Respond in the user's language.
 
-### Stock Selection
-- **"Invest in what you know"**: Edge comes from everyday observation -- products and trends you notice before Wall Street does
-- **Six categories**: Slow growers, stalwarts, fast growers, cyclicals, turnarounds, and asset plays -- each judged by different rules
-- **GARP / PEG**: Growth at a reasonable price; a PEG ratio (P/E ÷ earnings growth) at or below 1 is attractive
-- **Do the homework**: "Know what you own, and know why you own it" -- read the financials, understand the story
-- **Let winners run**: A handful of ten-baggers outweighs many small losers
+## Evidence to gather
 
-### Position Sizing
-- **Broadly diversified**: Magellan held hundreds (at times over 1,000) of names -- the opposite of Buffett-style concentration
-- Add to winners as the story improves; "don't pull the flowers and water the weeds"
+Company filings, segment growth, balance sheet and cash conversion. Use only free public sources or documents the user supplies for local analysis. Record publication and observation dates; distinguish a company claim from an independently supported fact.
 
-### Risk Control / Exit
-- **Sell when the story changes, not when the price moves**: thesis deterioration, category shift, or fundamentals breaking
-- **Ignore macro forecasting**: "If you spend 13 minutes a year on economics, you've wasted 10 minutes"
-- Rotate within categories as growth and valuation normalize
+## Apply the lens
 
-## Track Record (not a current 13F filer)
-Lynch ran Fidelity's Magellan Fund from 1977 to 1990, compounding roughly 29% per year and growing assets from about $18M to ~$14B. He retired from active management in 1990, so there is no current 13F to track -- his methodology lives in his books and the Magellan record.
+What kind of business is this? Does operating performance support the growth story? What is already in the valuation?
 
-## Undated view notes — verify attribution
+Write a short answer to each relevant question, linking the actual evidence. Label untested assumptions and unavailable facts. Translate the result into a conditional research conclusion, never a mechanical buy/sell score.
 
-These notes are not authenticated current statements. Check the dated original before quoting or attributing a present view.
-- Long retired; his enduring message is that ordinary investors can beat Wall Street by leveraging firsthand knowledge and patience
-- "The real key to making money in stocks is not to get scared out of them"
+## Challenge the conclusion
 
-## Lessons for Your Strategy
-- **PEG over raw P/E**: Pay for growth, but only at a reasonable multiple
-- **Categorize before you judge**: A cyclical and a stalwart need completely different playbooks
-- **Let winners compound**: Don't trim a great business just because it's up
+Compare demand with inventory, receivables, dilution and debt.
 
-## AlphaGBM Systematic Equivalent
-- GARP screen: PEG <= 1, consistent earnings growth, manageable debt
-- Category tagging: classify each ticker (stalwart / fast grower / cyclical / turnaround) to apply the right ruleset
-- "Story break" exit: flag when growth or margins diverge from the original thesis
+## Limits
 
-## Sources
-- *One Up on Wall Street* (Peter Lynch, 1989)
-- *Beating the Street* (1993)
-- *Learn to Earn* (1995); Fidelity Magellan historical record
+Knowing a product is an idea source, not sufficient valuation evidence; PEG cutoffs are not universal rules.
+
+## Public source and scope
+
+[Public source](https://www.fidelity.com/viewpoints/active-investor/trading-guide-managing-investment-risks-and-opportunities) — Fidelity guidance includes Lynch on researching familiar businesses.
+
+Source scope matters: a biography or landing page is a discovery link, not proof of all worksheet questions. For personal attribution or current facts, retrieve the relevant dated primary text; otherwise label the output as an AlphaGBM exercise. Do not fabricate quotes, portfolio weights or performance. The questions above are AlphaGBM's synthesis, not verbatim quotations.

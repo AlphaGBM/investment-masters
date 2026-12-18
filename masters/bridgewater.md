@@ -1,62 +1,29 @@
-# Ray Dalio -- Bridgewater Associates
+# Ray Dalio · 达利欧
 
-## One-Line Summary
-Diversify across uncorrelated return streams, balance risk not dollars, and build systems that work in any economic environment.
+## Lens: Economic exposures
 
-## Core Methodology
+Compare how an allocation responds to growth and inflation surprises. This is an AlphaGBM educational worksheet inspired by a public investing tradition, not the investor’s current opinion, endorsement or proprietary system. Respond in the user's language.
 
-### Portfolio Construction
-- **All-Weather**: Allocate by risk contribution, not dollar amount. Each economic regime (growth up/down x inflation up/down) gets balanced exposure
-- **Risk parity**: Lever up low-risk assets (bonds) and de-lever high-risk assets (equities) to equalize risk contribution
-- **Uncorrelated alpha**: Pure Alpha fund seeks returns from ~100 uncorrelated bets across global markets
-- **Systematic**: Every investment decision has a documented logic that can be tested and debugged
+## Evidence to gather
 
-### Position Sizing
-- **Risk budget based**: Positions sized by volatility, not conviction
-- **EWMA volatility**: Exponentially weighted moving average for dynamic risk adjustment
-- Target portfolio volatility: ~10-12% annualized for All-Weather
-- Leverage used to bring low-vol assets (bonds, TIPS) to target risk level
+Public asset returns, dates, volatility definitions, economic releases. Use only free public sources or documents the user supplies for local analysis. Record publication and observation dates; distinguish a company claim from an independently supported fact.
 
-### Risk Control / Exit
-- **"The Holy Grail of Investing"**: 15+ uncorrelated return streams reduce portfolio risk dramatically
-- Drawdown limits per strategy
-- Stress testing against historical crises (1929, 1971 Nixon shock, 2008, COVID)
-- Correlation monitoring: if correlations spike, reduce exposure
+## Apply the lens
 
-## Undated holdings notes — not current data
+Which exposures depend on growth? Which respond to inflation? Are weights balanced by dollars or risk?
 
-These legacy notes have no verified as-of date. Do not use weights or positions as current facts; read a dated original filing before making a holdings claim.
-*CIK: 0001350694 -- filing lookup via SEC EDGAR; this profile does not auto-update*
+Write a short answer to each relevant question, linking the actual evidence. Label untested assumptions and unavailable facts. Translate the result into a conditional research conclusion, never a mechanical buy/sell score.
 
-| Top Holdings | Approx. Weight | Notes |
-|-------------|---------------|-------|
-| SPY/IVV | ~15% | US equity exposure via ETFs |
-| EEM/VWO | ~8% | Emerging markets |
-| TLT/IEF | ~12% | Treasury bonds (risk parity) |
-| GLD/IAU | ~6% | Gold allocation |
-| PG, JNJ, KO | ~3% each | Defensive equity allocation |
+## Challenge the conclusion
 
-*Check latest: [SEC EDGAR - Bridgewater 13F](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001350694&type=13F&dateb=&owner=include&count=10)*
+Stress joint equity/bond losses, leverage and correlation changes.
 
-## Undated view notes — verify attribution
+## Limits
 
-These notes are not authenticated current statements. Check the dated original before quoting or attributing a present view.
-- "Cash is trash" (in low-rate environment) -- but reversed stance as rates rose in 2022-2023
-- On the current cycle: Emphasizes "big cycle" framework -- debt, political, and international order cycles all converging
+An educational exposure matrix is not the proprietary All Weather allocation or a guaranteed hedge.
 
-## Lessons for Your Strategy
-- **Risk parity beats equal-weight**: Allocate by volatility contribution, not dollar amount
-- **Dynamic rebalancing**: Use EWMA to adjust exposure as volatility changes
-- **Regime awareness**: Different assets win in different economic regimes -- position for all four quadrants
+## Public source and scope
 
-## AlphaGBM Systematic Equivalent
-- All-weather portfolio: Automated risk parity with EWMA volatility response
-- VIX state machine: Maps to Dalio's economic quadrants for regime detection
-- Portfolio rebalance: Dynamic, volatility-adjusted position sizing
+[Public source](https://www.bridgewater.com/research-and-insights/the-all-weather-story) — Public All Weather explanation; no proprietary portfolio replication.
 
-## Sources
-- *Principles* (Ray Dalio, 2017)
-- *Principles for Dealing with the Changing World Order* (Ray Dalio, 2021)
-- Bridgewater Daily Observations (for institutional clients)
-- All Weather white paper: publicly available summary
-- SEC 13F filings
+Source scope matters: a biography or landing page is a discovery link, not proof of all worksheet questions. For personal attribution or current facts, retrieve the relevant dated primary text; otherwise label the output as an AlphaGBM exercise. Do not fabricate quotes, portfolio weights or performance. The questions above are AlphaGBM's synthesis, not verbatim quotations.

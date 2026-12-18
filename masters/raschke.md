@@ -1,46 +1,29 @@
-# Linda Raschke -- LBRGroup
+# Linda Raschke · 琳达·拉施克
 
-## One-Line Summary
-Short-term technical trading with strict risk control: read market structure and momentum, take high-probability setups, and protect capital relentlessly.
+## Lens: Repeatable setup and execution
 
-## Core Methodology
+Describe a setup precisely enough to review its execution without forecasting certainty. This is an AlphaGBM educational worksheet inspired by a public investing tradition, not the investor’s current opinion, endorsement or proprietary system. Respond in the user's language.
 
-### Selection / Timing
-- **Technical, market-structure based**: Trade price action, momentum, and volatility patterns -- not fundamentals
-- **Defined setups**: A repeatable library of patterns (momentum pullbacks, the "Holy Grail," 80-20 bars, range breakouts)
-- **Short holding periods**: Day-to-swing trades, typically hours to a few days
-- **Edge from probability + execution**: No single trade matters; the edge is positive expectancy applied consistently
-- **Liquidity focus**: Trades liquid futures and equities where execution is clean
+## Evidence to gather
 
-### Position Sizing
-- **Small, consistent risk per trade**: Fixed-fractional risk -- never let one trade threaten the account
-- Scale into confirmed moves; avoid oversizing any single idea
+Public time-stamped prices with session definition; user-supplied decision notes. Use only free public sources or documents the user supplies for local analysis. Record publication and observation dates; distinguish a company claim from an independently supported fact.
 
-### Risk Control / Exit
-- **Hard stops, always**: "The whole secret to winning is in the management of losses" -- the exit is defined before the entry
-- **Cut losers fast, let winners reach targets**: discipline over prediction
-- **Process over outcome**: track expectancy and consistency, not individual trade P&L
+## Apply the lens
 
-## Why 13F Doesn't Help
-Raschke is a short-term technical trader (LBRGroup); positions turn over in hours to days and are not disclosed via 13F. Her methodology lives in her books, interviews, and decades of trading.
+What conditions define the setup? What invalidates it? How do spread, slippage and market session affect the result?
 
-## Undated view notes — verify attribution
+Write a short answer to each relevant question, linking the actual evidence. Label untested assumptions and unavailable facts. Translate the result into a conditional research conclusion, never a mechanical buy/sell score.
 
-These notes are not authenticated current statements. Check the dated original before quoting or attributing a present view.
-- Emphasizes that routine, consistency, and risk discipline -- not prediction -- separate professionals from amateurs
-- Profiled in *The New Market Wizards* as one of the few women featured
+## Challenge the conclusion
 
-## Lessons for Your Strategy
-- **Define the exit before the entry**: Risk is decided up front, not in the heat of the moment
-- **Expectancy beats accuracy**: A modest win rate with good risk/reward compounds; chasing high accuracy does not
-- **Trade a few repeatable setups**, not everything that moves
+Compare planned versus actual execution and check whether the sample includes failed setups.
 
-## AlphaGBM Systematic Equivalent
-- Technical signal library: momentum / pullback / breakout patterns with backtested expectancy
-- Fixed-fractional position sizing with mandatory stop placement
-- Trade-journal and expectancy tracking instead of outcome-chasing
+## Limits
 
-## Sources
-- *Street Smarts: High Probability Short-Term Trading Strategies* (Raschke & Connors, 1995)
-- *The New Market Wizards* (Jack Schwager, 1992)
-- LBRGroup educational material and interviews
+These are educational execution checks, not live signals or proprietary strategy parameters. Do not calculate a win rate without a defined sample.
+
+## Public source and scope
+
+[Public source](https://lindaraschke.net/) — Author’s public education starting point; retrieve a specific lesson before attribution.
+
+Source scope matters: a biography or landing page is a discovery link, not proof of all worksheet questions. For personal attribution or current facts, retrieve the relevant dated primary text; otherwise label the output as an AlphaGBM exercise. Do not fabricate quotes, portfolio weights or performance. The questions above are AlphaGBM's synthesis, not verbatim quotations.

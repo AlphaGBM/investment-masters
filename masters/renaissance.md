@@ -1,45 +1,29 @@
-# Jim Simons -- Renaissance Technologies
+# Jim Simons · 吉姆·西蒙斯
 
-## One-Line Summary
-Use mathematical models and massive datasets to find statistical patterns in markets -- no human judgment, no macro views, pure signal extraction.
+## Lens: Scientific testing of signals
 
-## Core Methodology
+Treat every apparent pattern as a testable research hypothesis. This is an AlphaGBM educational worksheet inspired by a public investing tradition, not the investor’s current opinion, endorsement or proprietary system. Respond in the user's language.
 
-### Stock Selection / Timing
-- **No fundamental analysis**: Zero interest in what a company does, its earnings, or management
-- **Pattern recognition**: Find statistically significant, non-obvious patterns in price/volume/alternative data
-- **Short holding periods**: Medallion fund average holding period is 1-2 days
-- **Massive diversification**: Thousands of small bets simultaneously across global markets
-- **Alternative data pioneer**: Used satellite imagery, weather data, trading flow data before it was mainstream
+## Evidence to gather
 
-### Position Sizing
-- **Model-driven**: Position sizes determined entirely by the model's signal strength and expected Sharpe
-- **Risk budget per signal**: Each signal has a volatility allocation, not a dollar allocation
-- **Leverage**: Medallion uses significant leverage (estimated 5-10x) because individual bets are small and diversified
-- **Automatic rebalancing**: Continuous, algorithmic rebalancing -- no human intervention
+Public historical sample, reproducible transformations, timestamped train/test split. Use only free public sources or documents the user supplies for local analysis. Record publication and observation dates; distinguish a company claim from an independently supported fact.
 
-### Risk Control / Exit
-- **Stop-losses embedded in models**: If a pattern stops working, the model drops it automatically
-- **Correlation monitoring**: Constantly monitors cross-strategy correlation; reduces exposure when correlations spike
-- **Regime detection**: Models adapt to changing market conditions (trending vs mean-reverting)
-- **Capacity constraint**: Medallion capped at ~$10B and closed to outside investors since 1993 -- returns decay with size
+## Apply the lens
 
-## Performance
-- Medallion Fund: ~66% annual gross returns (1988-2018), ~39% net of fees
-- Fees: 5% management + 44% performance -- investors still got ~39% net
-- Worst year: -0.5% (relative -- never lost significant capital)
-- Sharpe ratio estimated at 3-4+
+What could create the apparent pattern? Does a held-out period support it? What happens after realistic costs?
 
-## Why 13F Doesn't Help
-Renaissance's publicly filed 13F shows the RIEF and RIDA funds (institutional money), NOT the Medallion fund. Medallion's actual positions are never disclosed and change too rapidly for quarterly snapshots to be useful.
+Write a short answer to each relevant question, linking the actual evidence. Label untested assumptions and unavailable facts. Translate the result into a conditional research conclusion, never a mechanical buy/sell score.
 
-## Lessons for Your Strategy
-- **Quantitative discipline**: If you can't backtest it, don't trade it
-- **Small edge x many bets > big edge x few bets**: Diversification of signals reduces risk dramatically
-- **Data quality matters more than model complexity**: Garbage in = garbage out
-- **Capacity kills alpha**: The best strategies stop working at scale -- don't over-allocate
+## Challenge the conclusion
 
-## Sources
-- *The Man Who Solved the Market* (Gregory Zuckerman, 2019)
-- MIT and Stony Brook lectures by Simons
-- Renaissance Technologies SEC filings (RIEF/RIDA only)
+Check leakage, multiple comparisons, capacity and nonstationarity.
+
+## Limits
+
+This worksheet is AlphaGBM’s educational interpretation. It does not reconstruct Medallion or claim its leverage, holdings, execution rules or returns.
+
+## Public source and scope
+
+[Public source](https://www.simonsfoundation.org/2024/05/10/jim-simons/) — Biographical source starting point only; public biography does not establish proprietary trading mechanics.
+
+Source scope matters: a biography or landing page is a discovery link, not proof of all worksheet questions. For personal attribution or current facts, retrieve the relevant dated primary text; otherwise label the output as an AlphaGBM exercise. Do not fabricate quotes, portfolio weights or performance. The questions above are AlphaGBM's synthesis, not verbatim quotations.

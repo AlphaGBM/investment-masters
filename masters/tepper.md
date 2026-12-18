@@ -1,66 +1,29 @@
-# David Tepper -- Appaloosa Management
+# David Tepper · 大卫·泰珀
 
-## One-Line Summary
-Be greedy when others are terrified. The biggest returns come from buying quality assets during maximum pessimism -- then wait for mean reversion.
+## Lens: Distress versus temporary fear
 
-## Core Methodology
+Separate a depressed price from a business or security that can survive. This is an AlphaGBM educational worksheet inspired by a public investing tradition, not the investor’s current opinion, endorsement or proprietary system. Respond in the user's language.
 
-### Investment Philosophy
-- **Contrarian at extremes**: Tepper's edge is buying when the market is in maximum panic mode
-- **"Don't fight the Fed"**: Follows central bank policy closely. When the Fed is easing aggressively, buy risk assets
-- **Quality distressed**: Doesn't buy junk -- buys high-quality assets that are temporarily priced like junk
-- **Flexible across asset classes**: Equities, credit, distressed debt, macro -- goes where the opportunity is
+## Evidence to gather
 
-### Position Sizing
-- **Aggressive at extremes**: During 2009 financial crisis, went all-in on bank stocks and distressed debt
-- **Conservative otherwise**: Outside of panic periods, runs moderate risk
-- **Size reflects conviction AND setup**: Biggest positions only when (1) assets are cheap AND (2) there's a catalyst (Fed easing, policy change)
+Public balance sheet, debt maturities, capital structure and relevant policy documents. Use only free public sources or documents the user supplies for local analysis. Record publication and observation dates; distinguish a company claim from an independently supported fact.
 
-### Risk Control / Exit
-- **Sell into strength**: As assets recover, systematically reduces position
-- **Don't overstay**: "The key is to not be greedy when things go your way"
-- **Hedges during calm**: Uses options/shorts as portfolio insurance during non-crisis periods
-- **Macro risk awareness**: Monitors credit spreads, VIX, Fed policy for regime shifts
+## Apply the lens
 
-## Key Trades
-| Year | Trade | Thesis | Result |
-|------|-------|--------|--------|
-| 2009 | Long bank stocks + distressed bank debt | Fed backstopping banks = floor under prices | +$7B for fund, +$4B personal |
-| 2011 | Long risk after European debt crisis | "Best economy in world is US" | Large gains |
-| 2020 | Long risk after COVID crash | Unlimited Fed easing = buy everything | Significant gains |
+Is the problem liquidity or solvency? Who bears losses in the capital structure? What recovery assumptions are required?
 
-## Undated holdings notes — not current data
+Write a short answer to each relevant question, linking the actual evidence. Label untested assumptions and unavailable facts. Translate the result into a conditional research conclusion, never a mechanical buy/sell score.
 
-These legacy notes have no verified as-of date. Do not use weights or positions as current facts; read a dated original filing before making a holdings claim.
-*CIK: 0001656456 -- filing lookup via SEC EDGAR; this profile does not auto-update*
+## Challenge the conclusion
 
-| Top Holdings | Approx. Weight | Notes |
-|-------------|---------------|-------|
-| Big tech (MSFT, GOOGL, AMZN, META) | ~30% combined | Quality growth at scale |
-| Energy (various) | ~10% | Cyclical allocation |
-| Financials | ~8% | Banks during favorable rate environment |
+Include restructuring, dilution, prolonged stress and failed policy-support scenarios.
 
-*Check latest: [SEC EDGAR - Appaloosa 13F](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001656456&type=13F&dateb=&owner=include&count=10)*
+## Limits
 
-## The Tepper Signal
+This is an educational distressed-investing worksheet. A biography is not evidence for exact trade rules or current holdings.
 
-When to use the "Tepper playbook":
+## Public source and scope
 
-| Indicator | Threshold | What It Means |
-|-----------|----------|--------------|
-| VIX | > 35 | Market in panic |
-| Credit spreads (HY) | > 600bps | Credit stress = buying opportunity |
-| Fed policy | Emergency easing / QE | Central bank put in place |
-| Sentiment | Extreme fear (CNN <20) | Everyone is bearish = contrarian buy |
-| All four at once | | **Tepper moment** -- go aggressive |
+[Public source](https://www.cmu.edu/leadership/board/bot-bios/bio-tepper-david.pdf) — University biography establishes affiliation only; source a dated original presentation for personal attribution.
 
-## Lessons for Your Strategy
-- **Build a "panic detector"**: VIX + credit spreads + Fed policy + sentiment → automatic alert system
-- **Pre-commit capital for crises**: Keep 10-20% cash specifically earmarked for extreme opportunities
-- **Buy quality in panic**: Don't bottom-fish in junk; buy the best companies at panic prices
-- **Sell discipline**: Set recovery targets in advance; don't let greed prevent taking profits
-
-## Sources
-- Bloomberg, CNBC, and Reuters interviews (Tepper rarely writes public letters)
-- *The Alpha Masters* (Maneet Ahuja, 2012) -- chapter on Tepper
-- SEC 13F filings
+Source scope matters: a biography or landing page is a discovery link, not proof of all worksheet questions. For personal attribution or current facts, retrieve the relevant dated primary text; otherwise label the output as an AlphaGBM exercise. Do not fabricate quotes, portfolio weights or performance. The questions above are AlphaGBM's synthesis, not verbatim quotations.
