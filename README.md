@@ -6,6 +6,10 @@
 
 *15 investing perspectives, built for AI agents and human investors*
 
+Optional methodology reference. For AlphaGBM datasets, stock research, opportunities and courses, start with the [Skills catalogue](https://www.alphagbm.com/en/skills). This repository is not required for product access.
+
+可选的投资方法参考库。数据、个股研究、今日机会和课程统一从 [AlphaGBM Skills](https://www.alphagbm.com/zh/skills) 接入，不必安装本仓。
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Masters](https://img.shields.io/badge/masters-15-green.svg)](#the-15-masters) [![13F](https://img.shields.io/badge/13F-SEC%20EDGAR-orange.svg)](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=13F)
 
 [Quick Start](#quick-start) · [Client setup](docs/INSTALLATION.md) · [Result examples](docs/EXPERIENCE.md) · [The 15 Masters](#the-15-masters) · [AlphaGBM Skills](https://github.com/AlphaGBM/skills)
@@ -29,7 +33,7 @@ Use the shared [AlphaGBM Skills Q&A](https://github.com/AlphaGBM/skills/discussi
 
 ## Think Like Investing Legends
 
-Start with Buffett (value), Druckenmiller (macro trading), Lynch (growth) or Dalio (asset allocation). All 15 profiles are included in one Skill; the first four are discovery defaults, not a performance ranking. The bilingual [catalogue](catalog.json) also drives the AlphaGBM website's compact list.
+Start with Buffett (value), Druckenmiller (macro trading), Lynch (growth) or Dalio (asset allocation). All 15 profiles are included in one Skill; the first four are discovery defaults, not a performance ranking. The bilingual [catalogue](catalog.json) organizes this optional reference package.
 
 Ask naturally: “Use investment-masters to examine this company through Buffett's value-investing lens. Separate supplied evidence from facts still needing verification.”
 
