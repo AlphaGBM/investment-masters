@@ -1,63 +1,29 @@
-# Warren Buffett -- Berkshire Hathaway
+# Warren Buffett · 巴菲特
 
-## One-Line Summary
-Buy wonderful companies at fair prices, hold forever, and let compounding do the work.
+## Lens: Business quality and price
 
-## Core Methodology
+Explain how this business earns cash before discussing its share price. This is an AlphaGBM educational worksheet inspired by a public investing tradition, not the investor’s current opinion, endorsement or proprietary system. Respond in the user's language.
 
-### Stock Selection
-- **Moat**: Only invest in businesses with durable competitive advantages (brand, network effects, switching costs, cost advantages, regulatory barriers)
-- **Understandable**: "Never invest in a business you cannot understand" -- stays within circle of competence
-- **Quality management**: Honest, capable management with skin in the game
-- **Strong financials**: High ROE (>15%), consistent earnings growth, low debt, strong free cash flow
-- **Margin of safety**: Buy below intrinsic value -- the gap is your safety net
+## Evidence to gather
 
-### Position Sizing
-- **Concentrated**: Top 5 positions often represent 60-70% of portfolio
-- **"Put all your eggs in one basket, and watch that basket"**
-- Size proportional to conviction -- highest-conviction ideas get largest allocation
-- Berkshire's cash pile is itself a position: optionality for extreme opportunities
+Annual reports; cash flows; reinvestment and capital allocation history. Use only free public sources or documents the user supplies for local analysis. Record publication and observation dates; distinguish a company claim from an independently supported fact.
 
-### Risk Control / Exit
-- **Rarely sells**: "Our favorite holding period is forever"
-- Sells when: (1) thesis breaks, (2) better opportunity with much higher expected return, (3) management quality deteriorates
-- Risk is **permanent capital loss**, not volatility
-- Avoids leverage on equity positions
-- Uses insurance float as "free" leverage instead
+## Apply the lens
 
-## Undated holdings notes — not current data
+What protects returns on capital? Which reinvestment earns cash rather than accounting growth? What assumptions make the price reasonable?
 
-These legacy notes have no verified as-of date. Do not use weights or positions as current facts; read a dated original filing before making a holdings claim.
-*CIK: 0001067983 -- filing lookup via SEC EDGAR; this profile does not auto-update*
+Write a short answer to each relevant question, linking the actual evidence. Label untested assumptions and unavailable facts. Translate the result into a conditional research conclusion, never a mechanical buy/sell score.
 
-| Top Holdings | Approx. Weight | Notes |
-|-------------|---------------|-------|
-| AAPL | ~45% | Largest position by far; trimmed slightly in recent quarters |
-| BAC | ~10% | Core financials position |
-| AXP | ~8% | Decades-long holding |
-| KO | ~7% | Held since 1988 |
-| CVX | ~5% | Energy allocation |
+## Challenge the conclusion
 
-*Check latest: [SEC EDGAR - Berkshire 13F](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=13F&dateb=&owner=include&count=10)*
+Test moat erosion, debt refinancing and management incentives; high ROE alone can reflect leverage.
 
-## Undated view notes — verify attribution
+## Limits
 
-These notes are not authenticated current statements. Check the dated original before quoting or attributing a present view.
-- "The stock market is a device for transferring money from the impatient to the patient."
-- On AI (2024 shareholder meeting): Compared AI to nuclear weapons -- enormous potential, but "we let the genie out of the bottle" with uncertain consequences.
+Do not prescribe a fixed ROE cutoff, concentration or perpetual holding period. Insurance float is not costless or riskless.
 
-## Lessons for Your Strategy
-- **Quantify the moat**: ROE > 15%, consistent 5yr earnings growth > 10%, debt-to-equity < 0.5
-- **Concentration works if you do the work**: Don't over-diversify; 8-15 positions is plenty
-- **Time horizon matters**: Hold through drawdowns if thesis is intact -- selling on volatility destroys compounding
+## Public source and scope
 
-## AlphaGBM Systematic Equivalent
-- Stock scoring model: PE, PEG, ROE, margin, growth rate → G=B+M score
-- "Margin of safety" = target price vs current price spread
-- Risk score penalizes high debt, inconsistent earnings, poor management (governance flags)
+[Public source](https://www.berkshirehathaway.com/letters/1989.html) — 1989 shareholder letter: business quality and purchase price.
 
-## Sources
-- Berkshire Hathaway annual shareholder letters (1965-present): [berkshirehathaway.com/letters](https://www.berkshirehathaway.com/letters/letters.html)
-- *The Essays of Warren Buffett* (Lawrence Cunningham)
-- Berkshire annual meeting transcripts
-- SEC 13F filings
+Source scope matters: a biography or landing page is a discovery link, not proof of all worksheet questions. For personal attribution or current facts, retrieve the relevant dated primary text; otherwise label the output as an AlphaGBM exercise. Do not fabricate quotes, portfolio weights or performance. The questions above are AlphaGBM's synthesis, not verbatim quotations.

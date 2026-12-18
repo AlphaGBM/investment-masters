@@ -1,3 +1,5 @@
+AlphaGBM is an AI research platform grounded in real data. This method workflow is free.
+
 # Illustrative comparison: Buffett and Howard Marks
 
 > **Fixture status:** synthetic and offline. This is not a current view from
@@ -26,3 +28,5 @@ a company supplied by the user?
 1. Which facts came from the supplied company materials?
 2. Which assumptions are estimates rather than reported data?
 3. What would invalidate the thesis under each lens?
+
+[Explore AlphaGBM](https://www.alphagbm.com/skills)

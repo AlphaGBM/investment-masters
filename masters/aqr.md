@@ -1,63 +1,29 @@
-# Cliff Asness -- AQR Capital Management
+# Cliff Asness · 克利夫·阿斯内斯
 
-## One-Line Summary
-Markets are mostly efficient but systematically mispriced along known risk factors -- harvest these premia through disciplined, diversified, rules-based investing.
+## Lens: Factor evidence
 
-## Core Methodology
+Separate an economic hypothesis from a historical backtest. This is an AlphaGBM educational worksheet inspired by a public investing tradition, not the investor’s current opinion, endorsement or proprietary system. Respond in the user's language.
 
-### Investment Philosophy
-- **Factor investing**: Returns can be decomposed into exposure to systematic risk factors (value, momentum, carry, defensive/quality)
-- **Academic rigor**: Every strategy must have (1) economic rationale, (2) statistical evidence across markets and time periods, (3) implementation feasibility
-- **Diversification is the only free lunch**: Diversify across factors, asset classes, and geographies
-- **Behavioral finance**: Many factor premia exist because of human cognitive biases (overreaction, anchoring, herding)
+## Evidence to gather
 
-### Key Factors
+Public research paper, dated price/fundamental sample, costs and benchmark. Use only free public sources or documents the user supplies for local analysis. Record publication and observation dates; distinguish a company claim from an independently supported fact.
 
-| Factor | Definition | Why It Works |
-|--------|-----------|-------------|
-| **Value** | Buy cheap, sell expensive (P/B, P/E, EV/EBITDA) | Mean reversion + behavioral overreaction to bad news |
-| **Momentum** | Buy recent winners, sell recent losers (12-1 month returns) | Underreaction to information + herding |
-| **Carry** | Buy high-yield assets, sell low-yield (dividend yield, bond yield) | Compensation for risk |
-| **Defensive/Quality** | Buy low-beta, high-quality; sell high-beta, low-quality | Leverage aversion + lottery preference |
+## Apply the lens
 
-### Position Sizing
-- **Risk-weighted**: Equal risk contribution across factors, not equal dollar
-- **Volatility targeting**: Scale positions to target a specific portfolio volatility
-- **Long-short**: Most factor strategies are long-short to isolate the factor from market beta
-- **Rebalance systematically**: Monthly or quarterly, rules-based, no discretionary overrides
+Is the factor definition reproducible? Was it tested out of sample? Does it survive costs and alternate periods?
 
-### Risk Control / Exit
-- **No single-factor concentration**: Value can underperform for years (2018-2020 value drawdown was brutal for AQR)
-- **Blended factor portfolio**: Combining value + momentum + quality + carry smooths returns
-- **Maximum position limits**: No single position > X% of portfolio
-- **Drawdown monitoring**: Reduce leverage if portfolio drawdown exceeds threshold
+Write a short answer to each relevant question, linking the actual evidence. Label untested assumptions and unavailable facts. Translate the result into a conditional research conclusion, never a mechanical buy/sell score.
 
-## Performance
-- AQR manages ~$100B across institutional strategies
-- 2018-2020 was painful: value factor had historic drawdown
-- Long-term (20+ years): factor premia have delivered, but with significant variation in timing
+## Challenge the conclusion
 
-## Why 13F Doesn't Fully Help
-AQR's 13F shows long equity positions from their registered funds, but misses:
-- Short positions (critical for long-short factor strategies)
-- Futures and derivatives exposure
-- Non-equity factor positions (bonds, currencies, commodities)
+Test data mining, correlated exposures, crowding and implementation cost.
 
-## Undated view notes — verify attribution
+## Limits
 
-These notes are not authenticated current statements. Check the dated original before quoting or attributing a present view.
-- "Value is not dead, it was just expensive for a while" (post-2020 recovery)
-- Vocal critic of private equity's return smoothing and leverage
-- 200+ published research papers at [aqr.com/insights](https://www.aqr.com/insights)
+Published factor research does not reveal proprietary signals or promise future returns.
 
-## Lessons for Your Strategy
-- **Factor diversification**: Don't bet on one factor alone; combine value + momentum + quality
-- **Stick with it**: Factor premia are real but lumpy. The biggest risk is abandoning the strategy during drawdowns
-- **Rules over discretion**: Human overrides destroy systematic edge
-- **Rebalance matters**: Systematic rebalancing harvests mean reversion
+## Public source and scope
 
-## Sources
-- AQR research papers (200+): [aqr.com/insights](https://www.aqr.com/insights)
-- *Expected Returns* (Antti Ilmanen, AQR managing director)
-- *Your Complete Guide to Factor-Based Investing* (Berkin & Swedroe)
-- Cliff Asness blog posts and Twitter
+[Public source](https://www.aqr.com/Insights/Research/Journal-Article/Understanding-Expected-Returns) — AQR research on expected returns and style diversification.
+
+Source scope matters: a biography or landing page is a discovery link, not proof of all worksheet questions. For personal attribution or current facts, retrieve the relevant dated primary text; otherwise label the output as an AlphaGBM exercise. Do not fabricate quotes, portfolio weights or performance. The questions above are AlphaGBM's synthesis, not verbatim quotations.

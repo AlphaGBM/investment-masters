@@ -1,45 +1,29 @@
-# Liang Wenfeng -- High-Flyer (幻方量化) / DeepSeek
+# Liang Wenfeng · 梁文锋
 
-## One-Line Summary
-Engineer-driven quantitative investing: use AI, large datasets, and full automation to extract signal -- then reinvest the edge into fundamental AI research.
+## Lens: AI research discipline
 
-## Core Methodology
+Evaluate a quantitative research process without claiming access to its proprietary model. This is an AlphaGBM educational worksheet inspired by a public investing tradition, not the investor’s current opinion, endorsement or proprietary system. Respond in the user's language.
 
-### Selection / Timing
-- **Pure quant**: Machine-learning models over price, volume, and alternative data -- no discretionary stock-picking or macro calls
-- **Full automation**: Strategies execute systematically across thousands of A-share names with minimal human intervention
-- **AI-first infrastructure**: Built large GPU clusters for research; that same deep-learning capability later spun into DeepSeek (open-source LLMs)
-- **Engineering culture**: Hires researchers and engineers rather than traditional traders; treats investing as a research problem
+## Evidence to gather
 
-### Position Sizing
-- **Model-driven**: Position sizes set by signal strength and a risk budget, not by conviction or narrative
-- **Massive diversification**: Many small, decorrelated bets rather than a few large ones
+Public methodology descriptions and user-supplied synthetic or public research data. Use only free public sources or documents the user supplies for local analysis. Record publication and observation dates; distinguish a company claim from an independently supported fact.
 
-### Risk Control / Exit
-- **Embedded in the models**: Signals are dropped automatically as they decay; risk is monitored continuously
-- **Capacity awareness**: Quant edge erodes with size, so capital and strategy capacity are actively managed
-- Operates within China A-share regulatory constraints on quant/high-frequency activity
+## Apply the lens
 
-## Why 13F Doesn't Help
-High-Flyer (幻方) is a China-based quant manager trading primarily A-shares; it does not file a US SEC 13F, and positions turn over far too quickly for quarterly snapshots to be useful. Liang is now best known as the founder of DeepSeek.
+Is the target known at prediction time? Are training and test periods separate? How are costs and unstable regimes handled?
 
-## Undated view notes — verify attribution
+Write a short answer to each relevant question, linking the actual evidence. Label untested assumptions and unavailable facts. Translate the result into a conditional research conclusion, never a mechanical buy/sell score.
 
-These notes are not authenticated current statements. Check the dated original before quoting or attributing a present view.
-- Argues China should move from "application" to fundamental innovation in AI; DeepSeek open-sourced competitive LLMs at a fraction of typical training cost
-- Frames quant investing and AGI research as the same pursuit: turning data and compute into a durable edge
+## Challenge the conclusion
 
-## Lessons for Your Strategy
-- **If you can't backtest it, don't trade it**: Reproducibility and discipline over intuition
-- **Many small decorrelated bets** beat a few large ones for risk-adjusted return
-- **Reinvest the edge into capability**: Compounding infrastructure -- data, compute, talent -- is a durable advantage
+Check leakage, survivorship bias, repeated test selection and execution assumptions.
 
-## AlphaGBM Systematic Equivalent
-- Multi-signal quant scoring with automatic decay and regime detection
-- Risk-budgeted sizing across a broad, decorrelated universe
-- Backtest-gated deployment: nothing trades that hasn't been validated first
+## Limits
 
-## Sources
-- Interviews with Chinese tech press (暗涌Waves / 36Kr)
-- DeepSeek technical reports and open-source releases
-- Public profiles of High-Flyer (幻方量化)
+These are AlphaGBM research checks. Public descriptions of AI use do not disclose High-Flyer trading signals, sizing or performance.
+
+## Public source and scope
+
+[Public source](https://www.high-flyer.cn/fund/) — Official high-level AI/quantitative description, not a strategy specification.
+
+Source scope matters: a biography or landing page is a discovery link, not proof of all worksheet questions. For personal attribution or current facts, retrieve the relevant dated primary text; otherwise label the output as an AlphaGBM exercise. Do not fabricate quotes, portfolio weights or performance. The questions above are AlphaGBM's synthesis, not verbatim quotations.
